@@ -92,4 +92,14 @@ Use `npx -y batchdoc-mcp@0.1.2 mcp` for stdio. To register with one of Cursor, C
 
 ![BatchDoc 中文示例](assets/demo-batchdoc-zh.gif)
 
+## DeepSeek Harness
+
+[怎样用 Excel 名单批量生成 100 份 Word 证书？](https://www.zhiyuanv.com/deepseek-harness-batchdoc-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=batchdoc) · [教师办公](https://www.zhiyuanv.com/deepseek-harness-teaching-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=batchdoc)
+
+点击「体验示例」。三行里有两行编号相同，先看重复编号提示。 示例只有一行可生成。下载下方的独立练习包，里面是 100 行无重复的合成名单和两份已生成的样张。
+
+[How do I turn 100 Excel rows into individual Word certificates?](https://www.zhiyuanv.com/en/deepseek-harness-batchdoc-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=batchdoc) · [Teacher workflows](https://www.zhiyuanv.com/en/deepseek-harness-teaching-workflows.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=batchdoc)
+
+Try the example. Two of the three rows have duplicate IDs. Only one row is ready. The separate practice kit contains 100 synthetic rows with unique IDs and two sample outputs.
+
 [More local tools by Zhiyuan Vision](https://www.zhiyuanv.com/software.html?utm_source=github_crosspromo)
