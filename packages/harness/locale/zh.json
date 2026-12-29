@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Word 批量套打 · BatchDoc",
+    "description": "Word 批量套打：把名单逐行套入 Word 模板，先看样张再逐人生成，失败行可补做。批量写入前需确认样张和目录，本机处理。",
+    "detail": "README.zh.md"
+  }
+}
