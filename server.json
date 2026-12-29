@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/batchdoc",
   "title": "Word Mail Merge · BatchDoc",
   "description": "Word Mail Merge — Merge spreadsheet rows into individual Word files",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/batchdoc.html",
   "repository": {
     "url": "https://github.com/gifts1912/batchdoc",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "batchdoc-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },

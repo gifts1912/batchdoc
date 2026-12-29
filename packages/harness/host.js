@@ -25504,7 +25504,21 @@ function createWork(w, o) {
   const store = new Store(o.home, JSON.stringify([root, o.scope ?? "standalone"]));
   const runtime = o.host;
   async function call(name2, body, local = false, signal = new AbortController().signal) {
+    let pathField;
     try {
+      let workspacePath2 = function(value, directory = false) {
+        try {
+          return confined(root, value, directory);
+        } catch (err2) {
+          if (local && x2.success)
+            pathField = Object.keys(a.schema.shape).find((k) => {
+              const input3 = x2.data[k];
+              return input3 === value || Array.isArray(input3) && input3.includes(value) || k === "configRefs" && Array.isArray(input3) && input3.some((v) => x2.data.projectRef + "/" + v === value);
+            });
+          throw err2;
+        }
+      };
+      var workspacePath = workspacePath2;
       check2(Object.hasOwn(w.actions, name2), "UNKNOWN_ACTION");
       const a = w.actions[name2];
       check2(!a.local || local, "LOCAL_ONLY");
@@ -25514,15 +25528,16 @@ function createWork(w, o) {
       if (runtime?.validate)
         check2(await runtime.validate().catch(() => false), "OUT_OF_SCOPE");
       const x2 = a.schema.safeParse(body);
-      check2(x2.success);
+      if (!x2.success)
+        throw x2.error;
       const ctx = {
         root,
         store,
         local,
         signal,
         host: o.host,
-        read: (p) => readFileSync2(confined(root, p)),
-        dir: (p) => confined(root, p, true),
+        read: (p) => readFileSync2(workspacePath2(p)),
+        dir: (p) => workspacePath2(p, true),
         allow: async (key) => {
           if (o.account)
             check2(await o.account.allowed(key === void 0 ? void 0 : useKey(hash2(key))), "PRO_REQUIRED");
@@ -25539,7 +25554,7 @@ function createWork(w, o) {
     } catch (e) {
       const code = e instanceof Failure ? e.message : e instanceof SyntaxError || e instanceof external_exports.ZodError ? "INVALID_INPUT" : e?.code === "ENOENT" ? "NOT_FOUND" : "PROCESS_FAILED";
       const issue2 = local && e instanceof external_exports.ZodError ? e.issues[0] : void 0;
-      const detail = issue2 && {
+      const detail = pathField ? { field: pathField, reason: code } : issue2 && {
         field: issue2.path.filter((x2) => typeof x2 === "string").join("."),
         row: typeof issue2.path[0] === "number" ? issue2.path[0] + 1 : void 0,
         reason: issue2.code
@@ -30021,7 +30036,7 @@ import { join as join6 } from "node:path";
 // package.json
 var package_default = {
   name: "batchdoc",
-  version: "0.1.1",
+  version: "0.1.2",
   private: true,
   type: "module",
   description: "Word \u6279\u91CF\u5957\u6253\uFF1A\u628A\u540D\u5355\u9010\u884C\u5957\u5165 Word \u6A21\u677F\uFF0C\u5148\u770B\u6837\u5F20\u518D\u9010\u4EBA\u751F\u6210\uFF0C\u5931\u8D25\u884C\u53EF\u8865\u505A\u3002\u6279\u91CF\u5199\u5165\u524D\u9700\u786E\u8BA4\u6837\u5F20\u548C\u76EE\u5F55\uFF0C\u672C\u673A\u5904\u7406\u3002",
