@@ -37281,7 +37281,7 @@ var import_node_path7 = require("node:path");
 // package.json
 var package_default = {
   name: "batchdoc",
-  version: "0.1.0",
+  version: "0.1.1",
   private: true,
   type: "module",
   description: "Word \u6279\u91CF\u5957\u6253\uFF1A\u628A\u540D\u5355\u9010\u884C\u5957\u5165 Word \u6A21\u677F\uFF0C\u5148\u770B\u6837\u5F20\u518D\u9010\u4EBA\u751F\u6210\uFF0C\u5931\u8D25\u884C\u53EF\u8865\u505A\u3002\u6279\u91CF\u5199\u5165\u524D\u9700\u786E\u8BA4\u6837\u5F20\u548C\u76EE\u5F55\uFF0C\u672C\u673A\u5904\u7406\u3002",

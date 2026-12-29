@@ -1,0 +1,80 @@
+{
+  "name": "batchdoc",
+  "displayName": "Word Mail Merge · BatchDoc",
+  "displayNameShort": "Mail Merge · BatchDoc",
+  "displayNameZh": "Word 批量套打 · BatchDoc",
+  "displayNameMiniZh": "批量套打·BatchDoc",
+  "description": "Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview samples and retry failed rows without overwriting files. Local processing on your computer.",
+  "descriptionZh": "Word 批量套打：把名单逐行套入 Word 模板，先看样张再逐人生成，失败行可补做。批量写入前需确认样张和目录，本机处理。",
+  "capabilities": [
+    "Merge spreadsheet rows into individual Word files",
+    "Preview samples and retry failed rows without overwriting files",
+    "Process files locally without uploading source data"
+  ],
+  "capabilitiesZh": [
+    "把名单逐行套入 Word 模板",
+    "先看样张再逐人生成，失败行可补做",
+    "批量写入前需确认样张和目录，在本机处理"
+  ],
+  "keywords": [
+    "batchdoc",
+    "Word 批量套打",
+    "批量套打",
+    "Word Mail Merge",
+    "word",
+    "mail-merge",
+    "docx",
+    "excel",
+    "template",
+    "csv",
+    "roster",
+    "photo",
+    "printing",
+    "document",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "coreTerms": [
+    "批量套打",
+    "Word Mail Merge",
+    "Mail Merge",
+    "word"
+  ],
+  "githubTopics": [
+    "word",
+    "mail-merge",
+    "docx",
+    "excel",
+    "template",
+    "csv",
+    "roster",
+    "photo",
+    "printing",
+    "document",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp-server",
+    "mcp",
+    "local-first",
+    "typescript",
+    "codex",
+    "claude-code",
+    "cursor",
+    "batchdoc"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/batchdoc.html",
+  "repository": "https://github.com/gifts1912/batchdoc",
+  "category": "development"
+}
