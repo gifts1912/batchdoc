@@ -4,6 +4,16 @@ Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview s
 
 [中文使用指南](packages/harness/README.zh.md) · [English guide](packages/harness/README.md) · [Zhiyuan Vision tools](https://www.zhiyuanv.com/software.html?lang=en)
 
+## Try it in DeepSeek Harness
+
+Unzip the kit into your workspace. Choose certificate.docx and roster.xlsx, select id and use {{id}}.docx as the filename. Preview with an empty output folder, confirm and compare 0001 and 0100.
+
+[See the walkthrough](https://www.zhiyuanv.com/en/deepseek-harness-batchdoc-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=batchdoc) · [Practice files](https://www.zhiyuanv.com/assets/harness/certificate-example.zip)
+
+解压到工作区，选择 certificate.docx 和 roster.xlsx。编号列选 id，文件名用 {{id}}.docx。先在空目录预览，再确认生成。对照样张抽查 0001 和 0100。
+
+[操作教程](https://www.zhiyuanv.com/deepseek-harness-batchdoc-plugin.html?utm_source=github_crosspromo&utm_medium=readme&utm_campaign=batchdoc) · [练习包](https://www.zhiyuanv.com/assets/harness/certificate-example.zip)
+
 ## Install
 
 ```bash
