@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "batchdoc",
   "displayName": "Word Mail Merge · BatchDoc",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Word Mail Merge — Merge spreadsheet rows into individual Word files. Preview samples and retry failed rows without overwriting files. Local processing on your computer.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
