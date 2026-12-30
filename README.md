@@ -183,3 +183,10 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+## Pro annual pass · Pro 年会员
+
+免费检查名单和预览最多 3 份样张。Pro 可批量生成 Word 并补做失败行。 **¥39.9/年**，仅本插件有效，到期不自动续费。在插件面板开通或恢复，受限宿主只提供恢复入口。
+
+Preview up to three samples free. Pro generates the full batch and retries failed rows. **CNY 39.9/year** for BatchDoc only. No automatic renewal. Open the plugin panel to purchase or restore access. Some hosts support restoration only.
